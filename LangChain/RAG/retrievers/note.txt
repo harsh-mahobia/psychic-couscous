@@ -1,0 +1,12 @@
+ 
+1. Retrievers is a component of Langchain Fetches Data from a particular Data Source based on the User's Query
+2. In Langchain All Retrievers are Runnables 
+
+> Multiple type of retrievers based on usecases
+    1. Based on data sources
+        > Wikipedia retrievers
+    2. Vector Store
+    3. Archieve Retriever
+
+
+https://colab.research.google.com/drive/1vuuIYmJeiRgFHsH-ibH_NUFjtdc5D9P6?usp=sharing#scrollTo=UH3lPwDi7Myp

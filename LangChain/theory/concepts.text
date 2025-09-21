@@ -1,0 +1,21 @@
+LANGCHAIN - Chain-of-thought processing that breaks down tasks into smaller, manageable steps
+
+1. langchain
+2. langchain_core -> prompts, output_parsers
+3. langchain_community
+4. langchain_experimental 
+5. langchain_openai -> ChatOpenAI
+
+
+Security, Ethics, and Responsible AI :
+
+1. Bias detection and mitigation in generative models.
+2. Prompt injection and jailbreak prevention.
+3. Data privacy — understanding GDPR, HIPAA, or region-specific compliance.
+4. Hallucination management — grounding models to avoid fabricated content.
+
+LCEL - Lang Chain Expression Language | -> Runnables/LCEL.txt
+
+GLUE CODE : is code that connects different components, systems, or libraries so they can work together—even though they weren’t originally designed to do so. It doesn’t usually contain core business logic itself, but rather “glues” things together.
+
+RAG - Retrievel Augmented Generation -> RAG - Retrieval Augmented Generation/note.txt

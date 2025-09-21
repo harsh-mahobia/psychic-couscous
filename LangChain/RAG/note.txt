@@ -1,0 +1,71 @@
+
+
+RAG - Retrieval Augmented Generation
+
+This is the Technique help the LLMs to understand and give the output on the Untrained Data.
+That type of data are :
+1. Current Affairs
+2. Personal Information
+3. and several Untrained Informations/Knowledges
+
+RAG has generally 4 components : 
+1. Document Loaders
+2. Text Splitters
+3. Vector Databases
+3. Retrievers
+
+Document Loaders
+1. Text Loaders
+2. PyPDFLoaders
+3. WebBase Loaders
+4. CSV Loaders
+5. CUSTOM DATA LOADERS(BaseLoader)
+....several others
+
+Text Splitters
+1. Length Based(characters)
+2. Structure Based
+3. Code based
+.....others
+
+Vector Stores
+1. 
+
+
+
+LLM -> trained(parametric Knowledge) ->problem:
+1. Latest Data
+2. Private Data
+3. Hallucinations
+-> solutions
+1. FineTuning -> supervised/unsupervised(continious pretraining) -> 
+2. InContext Learning(emergent property) -> Learn from Prompts with examples(papers : Language Models are Few-Shot Learners)-> this is also known as RAG
+
+problem with fine tuning :
+1. Computationally expensive
+2. Technical Expertice
+
+
+RAG : -> Information Retrieval + Text Generation
+1. Indexing - External Knowledge Base
+2. Retrieval - Retrive Required data above layer
+3. Augmentation
+4. Generation
+
+--------Indexing----------
+1. Loader(document loaders)
+2. Chunking
+3. Embedding Generation
+4. Store in a vector store(External Knowledge base)
+
+---------Retrieval---------
+1. Embedd the user Query
+2. Find the similar data from vector store(Semantic Search)
+3. Rank them in particular order for most relevant result
+4. Fetch the Most relevant results
+
+---------Augmentation-------
+1. Take the value from Retriever
+2. Put into the LLM Prompt template
+
+-----------Generation--------

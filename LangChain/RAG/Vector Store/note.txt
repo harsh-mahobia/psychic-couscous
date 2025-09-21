@@ -1,0 +1,26 @@
+
+
+Problem : 
+1. Embedding Generation
+2. Storage
+3. Intellegent Search System
+
+Solution -> Vector Store 
+
+Vector Store = Store and Retrieve Numerical/Vector data
+Features :
+1. Storage 
+2. Similary Search
+3. Indexing = for fast similarity searches  
+4. CRUD operations
+
+example - FAISS - Facebook AI Similarity Search
+
+UseCase : 
+1. Semantic Search
+2. RAG
+3. Recommender Systems
+4. Images, Audio, Video searches
+
+
+Issueeeeeeeeeeeee : Not understand properly 

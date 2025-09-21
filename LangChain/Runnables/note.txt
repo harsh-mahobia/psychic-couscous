@@ -1,0 +1,36 @@
+What is Runnable?
+
+A base interface for anything that can be run (invoked).
+
+Provides a standard API:
+.invoke(input) → run once synchronously
+.batch(inputs) → run on multiple inputs at once
+.stream(input) → stream tokens as they come in
+.ainvoke(input) → async call 
+.abatch([input]) → async call
+
+Any prompt template, model, or chain that supports these methods is a Runnable.
+
+
+Runnables are divided into 2 categ.
+
+1. Task Specific Runnables
+2. Runnable Primitives
+
+
+Task Specific Runnables - perform task specific operations like LLM calls, Prompting, Retrival
+> core langchain component that is converted in to runnables so they can be used into pipelines
+> examples : ChatOpenAI, PromptTemplates, Retriver
+
+Runnable Primitives - 
+> Fundamental building block helps executing COMPLEX workflow in AI apps
+> It helps Orchestrate execution through -> Sequential, Parallel, Conditional Chain
+> Some Runnables: 
+>   RunnableBranch
+>   RunnableParallel
+>   RunnableLambda - RunnableLambda converts a python callable into a Runnable, for model that don't stream
+>   RunnableSequence
+>   RUNNABLEMAP - left
+>   RunnablePassthrough
+>   RunnableGenerator - for model that stream
+

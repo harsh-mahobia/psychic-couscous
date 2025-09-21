@@ -1,0 +1,16 @@
+
+LangChain Expression Language
+
+operator overload of pipe -> |
+this pipe operator is used in place of RunnableSequence as a part of LCEL
+eg : chain = prompts | model | parser
+
+to execute chains parallely using LCEL
+parallel = {
+    "name1" : chain1
+    "name2" : chain2
+} 
+
+eg : prompts | model | parallel
+
+
