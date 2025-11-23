@@ -1,6 +1,6 @@
-# Psychic Couscous: An Interactive LangChain Tutorial
+# AI Workflow Repo: An Interactive LangChain Tutorial
 
-Welcome to **Psychic Couscous**! This repository is designed as a hands-on tutorial for learners who want to understand and experiment with modern AI agent workflows using [LangChain](https://github.com/langchain-ai/langchain), [LangGraph](https://github.com/langchain-ai/langgraph), and popular transformer-based models.
+Welcome to **AI Workflow Repo**! This repository is designed as a hands-on tutorial for learners who want to understand and experiment with modern AI agent workflows using [LangChain](https://github.com/langchain-ai/langchain), [LangGraph](https://github.com/langchain-ai/langgraph), and popular transformer-based models.
 
 Here, you'll find practical code samples, notebook workflows, and step-by-step guides to help you learn about:
 
